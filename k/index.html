@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ختمة القرآن · زاد المنتظرين</title><link rel="stylesheet" href="/style.css"></head><body><div class="c">
+<img src="/icon.png" alt=""><h1>دعوة إلى ختمة القرآن</h1>
+<p>وصلتك دعوة للمشاركة في ختمة للقرآن الكريم عبر تطبيق «زاد المنتظرين».</p>
+<p>إذا كان التطبيق مثبّتاً عندك، اضغط الزرّ لفتح الختمة. وإن لم يكن، ثبّته ثم اضغط الرابط مرة أخرى.</p>
+<a class="b" id="open" href="#">افتح الختمة في التطبيق</a>
+<a class="b o" href="https://apps.apple.com/app/id6831762580">App Store</a>
+<a class="b o" href="https://play.google.com/store/apps/details?id=app.adeia.taqibat">Google Play</a>
+<p class="en">You have been invited to a Quran khatma in the Zad al-Muntazirin app. Open it in the app, or install the app and tap the link again.</p>
+</div>
+<script>
+// the khatma travels after "?" or "#"; the app reads it from the same address
+var q = location.search + location.hash, ua = navigator.userAgent;
+var open = document.getElementById('open');
+if (/android/i.test(ua)) open.href = 'intent://k/' + q + '#Intent;scheme=zadmun;package=app.adeia.taqibat;S.browser_fallback_url=' + encodeURIComponent('https://play.google.com/store/apps/details?id=app.adeia.taqibat') + ';end';
+else open.href = 'zadmun://k/' + q;
+</script></body></html>
