@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["HQX9AY54AD.app.adeia.taqibat"],
+        "components": [ { "/": "/k/*", "comment": "group and shared khatmas" } ]
+      }
+    ]
+  }
+}
