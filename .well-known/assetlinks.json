@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.adeia.taqibat",
+      "sha256_cert_fingerprints": [
+        "D7:D1:FA:11:1C:9E:77:72:EC:FC:4C:A8:56:2A:D4:B7:08:63:E9:56:81:82:07:AA:BF:5B:71:0F:E6:B3:A7:BF",
+        "B2:47:9B:8F:D5:B0:4A:C9:CD:34:F0:EE:22:03:F7:7B:57:30:81:FF:D0:7E:DB:40:80:B0:55:37:6B:8A:BF:2C"
+      ]
+    }
+  }
+]
